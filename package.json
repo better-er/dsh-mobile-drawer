@@ -1,6 +1,6 @@
 {
   "name": "dsh-mobile-drawer",
-  "version": "0.2.4",
+  "version": "0.2.5",
   "description": "「DSH·手机适配」：窄屏下把侧栏收起为可拖动的悬浮小方块，点会话自动收起，压掉切会话时的自动聚焦，并在输入框补一排手机键盘上没有的按键。",
   "homepage": "https://space.bilibili.com/497200545",
   "keywords": [
@@ -30,7 +30,8 @@
     },
     "./client": "./lib/client.js",
     "./cordis.patch.yml": "./cordis.patch.yml",
-    "./package.json": "./package.json"
+    "./package.json": "./package.json",
+    "./icon": "./icon.svg"
   },
   "files": [
     "lib/index.js",
@@ -38,7 +39,8 @@
     "lib/index.d.ts",
     "cordis.patch.yml",
     "README.md",
-    "docs/"
+    "docs/",
+    "icon.svg"
   ],
   "license": "MIT",
   "engines": {
